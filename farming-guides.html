@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farming Guides - Agricultural Information Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-green-50">
+    <!-- Navigation -->
+    <nav class="bg-green-800 text-white p-4 shadow-md">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold mb-4 md:mb-0">🌱 AgriHub</a>
+            <ul class="flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-6">
+                <li><a href="index.html" class="hover:text-green-200">Home</a></li>
+                <li><a href="farming-guides.html" class="hover:text-green-200 font-medium">Farming Guides</a></li>
+                <li><a href="crop-details.html" class="hover:text-green-200">Crop Details</a></li>
+                <li><a href="pest-control.html" class="hover:text-green-200">Pest Control</a></li>
+                <li><a href="contact.html" class="hover:text-green-200">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="bg-green-600 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-4">Farming Guides</h1>
+            <p class="text-xl max-w-3xl mx-auto">Step-by-step instructions, tips, and best practices for successful farming</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto py-12 px-4">
+        <!-- Category Filter -->
+        <div class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-green-800">Browse by Category</h2>
+            <div class="flex flex-wrap gap-4">
+                <button class="bg-green-700 text-white px-4 py-2 rounded-lg hover:bg-green-800 transition">All Guides</button>
+                <button class="bg-green-200 text-green-800 px-4 py-2 rounded-lg hover:bg-green-300 transition">By Crop Type</button>
+                <button class="bg-green-200 text-green-800 px-4 py-2 rounded-lg hover:bg-green-300 transition">By Season</button>
+                <button class="bg-green-200 text-green-800 px-4 py-2 rounded-lg hover:bg-green-300 transition">By Farming Method</button>
+            </div>
+        </div>
+
+        <!-- Guides Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Guide 1 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-green-100 flex items-center justify-center">
+                    <span class="text-6xl">🌽</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-green-100 text-green-800 text-sm px-3 py-1 rounded-full mb-2">Crop Type</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Corn Cultivation Guide</h3>
+                    <p class="text-gray-600 mb-4">Complete guide to growing corn from seed selection to harvesting.</p>
+                    <a href="#" class="text-green-700 font-semibold hover:underline">Read Guide →</a>
+                </div>
+            </div>
+            
+            <!-- Guide 2 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-yellow-100 flex items-center justify-center">
+                    <span class="text-6xl">🍅</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-yellow-100 text-yellow-800 text-sm px-3 py-1 rounded-full mb-2">Seasonal</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Spring Planting Schedule</h3>
+                    <p class="text-gray-600 mb-4">Optimal timing for planting various crops during spring season.</p>
+                    <a href="#" class="text-green-700 font-semibold hover:underline">Read Guide →</a>
+                </div>
+            </div>
+            
+            <!-- Guide 3 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-blue-100 flex items-center justify-center">
+                    <span class="text-6xl">💧</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-blue-100 text-blue-800 text-sm px-3 py-1 rounded-full mb-2">Method</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Drip Irrigation Setup</h3>
+                    <p class="text-gray-600 mb-4">How to install and maintain efficient drip irrigation systems.</p>
+                    <a href="#" class="text-green-700 font-semibold hover:underline">Read Guide →</a>
+                </div>
+            </div>
+            
+            <!-- Guide 4 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-purple-100 flex items-center justify-center">
+                    <span class="text-6xl">🌱</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-purple-100 text-purple-800 text-sm px-3 py-1 rounded-full mb-2">Method</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Organic Farming Practices</h3>
+                    <p class="text-gray-600 mb-4">Sustainable and chemical-free farming techniques for healthier crops.</p>
+                    <a href="#" class="text-green-700 font-semibold hover:underline">Read Guide →</a>
+                </div>
+            </div>
+            
+            <!-- Guide 5 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-orange-100 flex items-center justify-center">
+                    <span class="text-6xl">🥕</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-orange-100 text-orange-800 text-sm px-3 py-1 rounded-full mb-2">Crop Type</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Root Vegetable Cultivation</h3>
+                    <p class="text-gray-600 mb-4">Growing carrots, potatoes, and other root vegetables successfully.</p>
+                    <a href="#" class="text-green-700 font-semibold hover:underline">Read Guide →</a>
+                </div>
+            </div>
+            
+            <!-- Guide 6 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-red-100 flex items-center justify-center">
+                    <span class="text-6xl">❄️</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-red-100 text-red-800 text-sm px-3 py-1 rounded-full mb-2">Seasonal</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Winter Crop Protection</h3>
+                    <p class="text-gray-600 mb-4">Methods to protect your crops from frost and cold weather damage.</p>
+                    <a href="#" class="text-green-700 font-semibold hover:underline">Read Guide →</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-green-900 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2023 Agricultural Information Hub. All rights reserved.</p>
+            <p class="mt-2">Empowering farmers with knowledge for sustainable agriculture.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

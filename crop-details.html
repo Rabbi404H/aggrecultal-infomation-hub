@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Details - Agricultural Information Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-green-50">
+    <!-- Navigation -->
+    <nav class="bg-green-800 text-white p-4 shadow-md">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold mb-4 md:mb-0">🌱 AgriHub</a>
+            <ul class="flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-6">
+                <li><a href="index.html" class="hover:text-green-200">Home</a></li>
+                <li><a href="farming-guides.html" class="hover:text-green-200">Farming Guides</a></li>
+                <li><a href="crop-details.html" class="hover:text-green-200 font-medium">Crop Details</a></li>
+                <li><a href="pest-control.html" class="hover:text-green-200">Pest Control</a></li>
+                <li><a href="contact.html" class="hover:text-green-200">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="bg-green-600 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-4">Crop Details</h1>
+            <p class="text-xl max-w-3xl mx-auto">Comprehensive information on different crops, varieties, cultivation methods, and requirements</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto py-12 px-4">
+        <!-- Category Navigation -->
+        <div class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-green-800">Browse by Category</h2>
+            <div class="flex flex-wrap gap-4">
+                <button class="bg-green-700 text-white px-4 py-2 rounded-lg hover:bg-green-800 transition">All Crops</button>
+                <button class="bg-green-200 text-green-800 px-4 py-2 rounded-lg hover:bg-green-300 transition">Grains</button>
+                <button class="bg-green-200 text-green-800 px-4 py-2 rounded-lg hover:bg-green-300 transition">Fruits</button>
+                <button class="bg-green-200 text-green-800 px-4 py-2 rounded-lg hover:bg-green-300 transition">Vegetables</button>
+                <button class="bg-green-200 text-green-800 px-4 py-2 rounded-lg hover:bg-green-300 transition">Cash Crops</button>
+            </div>
+        </div>
+
+        <!-- Crops Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Crop 1 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-yellow-100 flex items-center justify-center">
+                    <span class="text-6xl">🌽</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-yellow-100 text-yellow-800 text-sm px-3 py-1 rounded-full mb-2">Grains</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Corn (Maize)</h3>
+                    <p class="text-gray-600 mb-4">A staple cereal grain grown worldwide for human consumption, animal feed, and industrial uses.</p>
+                    <div class="flex justify-between items-center">
+                        <a href="#" class="text-green-700 font-semibold hover:underline">View Details →</a>
+                        <span class="text-sm text-gray-500">Zea mays</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Crop 2 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-red-100 flex items-center justify-center">
+                    <span class="text-6xl">🍅</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-red-100 text-red-800 text-sm px-3 py-1 rounded-full mb-2">Vegetables</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Tomato</h3>
+                    <p class="text-gray-600 mb-4">A popular fruit-vegetable rich in vitamins and antioxidants, used in various cuisines worldwide.</p>
+                    <div class="flex justify-between items-center">
+                        <a href="#" class="text-green-700 font-semibold hover:underline">View Details →</a>
+                        <span class="text-sm text-gray-500">Solanum lycopersicum</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Crop 3 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-orange-100 flex items-center justify-center">
+                    <span class="text-6xl">🍊</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-orange-100 text-orange-800 text-sm px-3 py-1 rounded-full mb-2">Fruits</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Orange</h3>
+                    <p class="text-gray-600 mb-4">Citrus fruit known for its high vitamin C content, grown in tropical and subtropical regions.</p>
+                    <div class="flex justify-between items-center">
+                        <a href="#" class="text-green-700 font-semibold hover:underline">View Details →</a>
+                        <span class="text-sm text-gray-500">Citrus × sinensis</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Crop 4 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-brown-100 flex items-center justify-center">
+                    <span class="text-6xl">☕</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-brown-100 text-brown-800 text-sm px-3 py-1 rounded-full mb-2">Cash Crops</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Coffee</h3>
+                    <p class="text-gray-600 mb-4">A popular beverage crop grown in tropical regions, known for its stimulating properties.</p>
+                    <div class="flex justify-between items-center">
+                        <a href="#" class="text-green-700 font-semibold hover:underline">View Details →</a>
+                        <span class="text-sm text-gray-500">Coffea</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Crop 5 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-green-100 flex items-center justify-center">
+                    <span class="text-6xl">🥬</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-green-100 text-green-800 text-sm px-3 py-1 rounded-full mb-2">Vegetables</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Lettuce</h3>
+                    <p class="text-gray-600 mb-4">Leafy green vegetable commonly used in salads, rich in vitamins A and K.</p>
+                    <div class="flex justify-between items-center">
+                        <a href="#" class="text-green-700 font-semibold hover:underline">View Details →</a>
+                        <span class="text-sm text-gray-500">Lactuca sativa</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Crop 6 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="h-48 bg-yellow-100 flex items-center justify-center">
+                    <span class="text-6xl">🍌</span>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block bg-yellow-100 text-yellow-800 text-sm px-3 py-1 rounded-full mb-2">Fruits</span>
+                    <h3 class="text-xl font-bold mb-3 text-green-800">Banana</h3>
+                    <p class="text-gray-600 mb-4">A tropical fruit rich in potassium, grown in warm climates worldwide.</p>
+                    <div class="flex justify-between items-center">
+                        <a href="#" class="text-green-700 font-semibold hover:underline">View Details →</a>
+                        <span class="text-sm text-gray-500">Musa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Crop Example -->
+        <div class="mt-16 bg-white rounded-lg shadow-lg p-8">
+            <h2 class="text-3xl font-bold mb-6 text-green-800 text-center">Tomato Crop Profile</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-green-700">Cultivation Information</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">•</span>
+                            <span><strong>Soil Requirements:</strong> Well-drained, loamy soil with pH 6.0-6.8</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">•</span>
+                            <span><strong>Climate:</strong> Warm season crop, sensitive to frost</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">•</span>
+                            <span><strong>Watering:</strong> Regular, consistent moisture, avoid overhead watering</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">•</span>
+                            <span><strong>Harvest Time:</strong> 60-100 days after planting depending on variety</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-green-700">Nutritional Values (per 100g)</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">•</span>
+                            <span><strong>Calories:</strong> 18 kcal</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">•</span>
+                            <span><strong>Vitamin C:</strong> 14 mg (23% DV)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">•</span>
+                            <span><strong>Vitamin A:</strong> 833 IU (17% DV)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">•</span>
+                            <span><strong>Potassium:</strong> 237 mg (7% DV)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-8">
+                <h3 class="text-xl font-bold mb-4 text-green-700">Potential Uses</h3>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full">Fresh Consumption</span>
+                    <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full">Cooking</span>
+                    <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full">Sauces & Pastes</span>
+                    <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full">Juices</span>
+                    <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full">Canning</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-green-900 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2023 Agricultural Information Hub. All rights reserved.</p>
+            <p class="mt-2">Empowering farmers with knowledge for sustainable agriculture.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
